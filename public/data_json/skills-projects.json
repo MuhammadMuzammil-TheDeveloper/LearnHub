@@ -1,0 +1,61 @@
+
+{
+  "items": [
+    {
+      "id": 1,
+      "type": "Skill",
+      "title": "JavaScript",
+      "description": "Working with ES6+, DOM manipulation, asynchronous JavaScript and APIs.",
+      "technologies": ["ES6+", "DOM", "Fetch API"]
+    },
+    {
+      "id": 2,
+      "type": "Project",
+      "title": "TRIMLY",
+      "description": "A salon booking platform with customer, barber and salon owner workflows.",
+      "technologies": ["React", "Node.js", "Express", "MongoDB"]
+    },
+    {
+      "id": 3,
+      "type": "Skill",
+      "title": "React.js",
+      "description": "Building component-based user interfaces using props, state and hooks.",
+      "technologies": ["Components", "useState", "useEffect"]
+    },
+    {
+      "id": 4,
+      "type": "Project",
+      "title": "SafeGuard",
+      "description": "A Chrome and Edge extension focused on accountability-based self-discipline.",
+      "technologies": ["JavaScript", "Chrome Extension", "Manifest V3"]
+    },
+    {
+      "id": 5,
+      "type": "Skill",
+      "title": "Node.js & Express",
+      "description": "Developing backend APIs, middleware and server-side application logic.",
+      "technologies": ["Node.js", "Express", "REST APIs"]
+    },
+    {
+      "id": 6,
+      "type": "Project",
+      "title": "AI Pulse Blog",
+      "description": "WordPress blog development work involving theme customization and Elementor.",
+      "technologies": ["WordPress", "Elementor", "ACF"]
+    },
+    {
+      "id": 7,
+      "type": "Skill",
+      "title": "MongoDB",
+      "description": "Working with NoSQL databases, Mongoose models and database relationships.",
+      "technologies": ["MongoDB", "Mongoose", "CRUD"]
+    },
+    {
+      "id": 8,
+      "type": "Project",
+      "title": "WanderTrail Media",
+      "description": "Travel-focused website development and WordPress content work.",
+      "technologies": ["WordPress", "Elementor", "Web Development"]
+    }
+  ]
+}
