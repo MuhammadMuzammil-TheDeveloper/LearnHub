@@ -6,6 +6,7 @@ import { ProductList } from './components/ProductList'
 import { StudentCard } from './components/StudentCard'
 import { StudentCard1 } from './components/updatedstudentdata'
 import { SkillsProjects } from './components/SkillsProjects'
+import StudentListApi from "./components/StudentListApi";
 
 function App() {
   const studentData = {
@@ -41,6 +42,9 @@ function App() {
           <SkillsProjects />
 
       </main>
+       <div>
+            <StudentListApi />
+        </div>
 
       <Footer />
 

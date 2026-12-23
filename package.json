@@ -29,5 +29,18 @@
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
     "vite": "^8.4.3"
-  }
+  },
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MuhammadMuzammil-TheDeveloper/LearnHub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MuhammadMuzammil-TheDeveloper/LearnHub/issues"
+  },
+  "homepage": "https://github.com/MuhammadMuzammil-TheDeveloper/LearnHub#readme"
 }
